@@ -1,138 +1,136 @@
  <div align="center">
 
-<img src="prashanthi-github-banner.png" width="100%" alt="Prashanthi AI/ML Developer"/>
+<img src="prashanthi-github-banner.png" width="100%" alt="Vanamu Prashanthi - AI/ML Developer"/>
+
+<br/>
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=AI%2FML+Developer;Generative+AI+Enthusiast;Cloud+Technology+Explorer;Building+Intelligent+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Developer;Generative+AI+Enthusiast;Cloud+Technology+Explorer;Building+Intelligent+Real-World+Solutions" alt="Animated introduction"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Sparkle-1010">
+<img src="https://img.shields.io/badge/GitHub-Sparkle--1010-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/vanamu-prashanthi">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 👋 Hi, I'm Prashanthi!
+## 👩‍💻 About Me
 
-### AI & Machine Learning Developer | Generative AI | Cloud
+### Hi, I'm Prashanthi! 👋
 
-I'm a Computer Science and Engineering student specializing in Artificial Intelligence, passionate about developing intelligent applications and solving real-world problems.
+**AI & Machine Learning Developer | Generative AI | Cloud Technologies**
 
-- 🔭 Working on **Uncertainty-Aware GeoAI for Mineral Exploration**.
-- 🤖 Interested in Machine Learning and Deep Learning.
-- 🧠 Exploring Generative AI, RAG and LLMs.
-- ☁️ Learning AWS and cloud technologies.
-- 💻 Building practical end-to-end AI applications.
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence, interested in developing intelligent applications that solve practical problems.
+
+I enjoy working across the AI development lifecycle, from data preprocessing and model development to backend integration and application deployment.
+
+- 🔭 **Currently building:** Uncertainty-Aware GeoAI for Mineral Exploration.
+- 🤖 **AI Interests:** Machine Learning, Deep Learning and Generative AI.
+- 🧠 **Exploring:** RAG, LLMs, Bayesian Machine Learning and Spatial AI.
+- ☁️ **Cloud:** AWS and serverless application development.
+- 💡 **Focus:** Building practical, scalable and intelligent applications.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ Technical Skills
 
-**Languages**
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css"/>
+</p>
 
-**AI & Machine Learning**
+### AI, Machine Learning & Data Science
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+</p>
 
-**Backend & Generative AI**
+### Generative AI & Backend Development
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs" />
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+</p>
 
-**Cloud & Tools**
+### Cloud, Databases & Tools
 
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,postgres" />
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,postgres,mysql,git,github,vscode,linux"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Uncertainty-Aware GeoAI for Mineral Exploration
+### 01. Uncertainty-Aware GeoAI for Mineral Exploration
 
-- CNN-based mineral prospectivity prediction.
-- Bayesian uncertainty estimation.
-- Gaussian Process spatial modelling.
+<em>AI-powered mineral prospectivity mapping with uncertainty estimation.</em>
+
+My flagship academic project focuses on identifying potentially mineralized regions using multiple geospatial datasets and machine learning techniques.
+
+**Key Features**
 - Multi-source geospatial data integration.
-- Intelligent exploration target identification.
+- CNN-based mineral prospectivity prediction.
+- Bayesian uncertainty estimation using Monte Carlo inference and ensemble predictions.
+- Gaussian Process spatial modelling.
+- Lower Confidence Bound-based exploration target selection.
+- Interactive geospatial visualization.
 
-**Tech:** Python, PyTorch, CNN, Bayesian ML, Gaussian Processes, GeoAI.
+**Technology Stack**
 
-### 2. SmartDocAI – RAG-Based Document Assistant
+`Python` `PyTorch` `CNN` `Bayesian ML` `Gaussian Processes` `GeoAI` `GIS`
 
-- Multi-document upload and processing.
-- Semantic search and retrieval.
+---
+
+### 02. SmartDocAI – Intelligent Document Assistant
+
+<em>A Retrieval-Augmented Generation application for interacting with documents.</em>
+
+An AI-powered document assistant designed to retrieve relevant information from uploaded documents and generate contextual answers.
+
+**Key Features**
+- Multi-document processing.
+- Text chunking and embedding generation.
+- Semantic similarity search.
 - RAG-based question answering.
 - LLM integration using Gemini.
+- Conversational document interaction.
 
-**Tech:** Python, FastAPI, LangChain, FAISS, Gemini, React.
+**Technology Stack**
 
-### 3. Lung Infection Detection Using CNN
-
-- Chest X-ray image preprocessing.
-- Normal and Pneumonia classification.
-- CNN-based image prediction.
-- Image upload interface.
-
-**Tech:** Python, TensorFlow, Keras, OpenCV.
-
-### 4. Event-Driven Serverless ETL Pipeline
-
-- Data storage using Amazon S3.
-- Event-driven execution using AWS Lambda.
-- ETL processing using AWS Glue.
-- Automated data transformation.
-
-**Tech:** AWS S3, Lambda, Glue, Python.
+`Python` `FastAPI` `LangChain` `FAISS` `Gemini API` `React`
 
 ---
 
-## 📊 GitHub Statistics
+### 03. Lung Infection Detection Using CNN
 
-<div align="center">
+<em>Deep learning-based chest X-ray classification.</em>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sparkle-1010&show_icons=true&theme=tokyonight&hide_border=true"/>
+A medical image analysis application developed to classify chest X-ray images into Normal and Pneumonia categories.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sparkle-1010&layout=compact&theme=tokyonight&hide_border=true"/>
+**Key Features**
+- Chest X-ray preprocessing.
+- CNN model development.
+- Image classification.
+- Prediction interface with image upload.
 
-</div>
+**Technology Stack**
 
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Sparkle-1010&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sparkle-1010&bg_color=0d1117&color=22d3ee&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="100%"/>
-
-</div>
+`Python` `TensorFlow` `Keras` `CNN` `OpenCV` `Tkinter`
 
 ---
 
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Sparkle-1010">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/vanamu-prashanthi">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### ✨ Learning | Building | Innovating
-
-*"Turning ideas into intelligent solutions."*
-
-</div>
+### 04
