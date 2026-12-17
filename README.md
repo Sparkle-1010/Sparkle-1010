@@ -206,21 +206,26 @@ A cloud-based data processing workflow that uses AWS services to automate data m
 
 ---
 
+
 ## 04 — GitHub Analytics
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Sparkle-1010&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&include_all_commits=true" alt="GitHub Statistics"/>
+### My Development Stack
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sparkle-1010&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most Used Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sparkle-1010&layout=donut&theme=tokyonight&hide_border=true&langs_count=6" width="420" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/followers/Sparkle-1010?style=for-the-badge&logo=github&label=Followers&color=0891b2" alt="GitHub followers"/>
+<a href="https://github.com/Sparkle-1010?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-My_Repositories-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Sparkle-1010?tab=followers">
+<img src="https://img.shields.io/github/followers/Sparkle-1010?style=for-the-badge&color=7C3AED&label=Developer%20Community"/>
+</a>
 
 </div>
-
----
 
 ## 05 — Beyond the Code
 
