@@ -1,176 +1,258 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="prashanthi-github-banner.png" width="100%" alt="Vanamu Prashanthi - AI/ML Developer"/>
+<img src="prashanthi-github-banner.png" width="100%" alt="Vanamu Prashanthi | AI/ML Developer"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Developer;Generative+AI+Enthusiast;Cloud+Technology+Explorer;Building+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=650\&lines=AI+%26+Machine+Learning+Developer;Generative+AI+Enthusiast;Cloud+Technology+Explorer;Building+Intelligent+Solutions)" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Generative+AI+%7C+RAG+%7C+LLMs;Geospatial+AI+%7C+Deep+Learning;Cloud+Technology+%7C+AWS;Building+Technology+That+Matters." alt="Animated developer introduction"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/Sparkle-1010](https://github.com/Sparkle-1010)">\<img src="[https://img.shields.io/badge/GitHub-Sparkle--1010-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sparkle--1010-181717?style=for-the-badge\&logo=github)"/>\</a>
-\<a href="[https://www.linkedin.com/in/vanamu-prashanthi](https://www.linkedin.com/in/vanamu-prashanthi)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>\</a>
+<a href="https://github.com/Sparkle-1010"><img src="https://img.shields.io/badge/GitHub-Sparkle--1010-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/vanamu-prashanthi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
-\</div>
+<br/><br/>
+
+**LEARN &nbsp; • &nbsp; BUILD &nbsp; • &nbsp; INNOVATE**
+
+</div>
 
 ---
 
-## 👩‍💻 About Me
+## 01 — About Me
 
-### Hi, I'm Prashanthi! 👋
+### Hello, I'm Prashanthi! 👋
 
 **AI & Machine Learning Developer | Generative AI | Cloud Technologies**
 
-I'm a Computer Science and Engineering student specializing in Artificial Intelligence, passionate about building intelligent applications and solving real-world problems.
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence, passionate about transforming ideas into practical, intelligent applications.
 
-- 🔭 Currently working on **Uncertainty-Aware GeoAI for Mineral Exploration**.
-- 🤖 Interested in Machine Learning and Deep Learning.
-- 🧠 Exploring Generative AI, RAG, LLMs and Bayesian ML.
-- ☁️ Learning AWS and cloud technologies.
-- 💡 Focused on building practical AI applications.
+I enjoy exploring the intersection of machine learning, modern AI systems, geospatial intelligence and cloud computing.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**WHAT I BUILD**
+
+- Intelligent ML applications
+- Deep learning solutions
+- RAG-based AI assistants
+- Geospatial AI systems
+- Cloud-based workflows
+
+</td>
+<td width="50%" valign="top">
+
+**WHAT I EXPLORE**
+
+- Generative AI and LLMs
+- Bayesian Machine Learning
+- CNN architectures
+- Spatial modelling
+- AWS and deployment
+
+</td>
+</tr>
+</table>
+
+**Currently focused on:** Uncertainty-Aware GeoAI for Mineral Exploration.
 
 ---
 
-## ⚡ Technical Skills
+## 02 — Technology Stack
 
-**Programming Languages**
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=python,java,js,html,css](https://skillicons.dev/icons?i=python,java,js,html,css)"/>
+**PROGRAMMING**
 
-**AI, Machine Learning & Data Science**
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
 
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)"/>
+<br/><br/>
 
-**Generative AI & Backend**
+**AI • MACHINE LEARNING • DATA SCIENCE**
 
-\<img src="[https://skillicons.dev/icons?i=fastapi,flask,react,nextjs](https://skillicons.dev/icons?i=fastapi,flask,react,nextjs)"/>
-\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/FAISS-00599C?style=for-the-badge](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark"/>
 
-**Cloud, Databases & Tools**
+<br/>
 
-\<img src="[https://skillicons.dev/icons?i=aws,docker,postgres,mysql,git,github,vscode,linux](https://skillicons.dev/icons?i=aws,docker,postgres,mysql,git,github,vscode,linux)"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+
+<br/><br/>
+
+**GENERATIVE AI • BACKEND • FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs&theme=dark"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/FAISS-00599C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+
+<br/><br/>
+
+**CLOUD • DATABASES • DEVELOPMENT TOOLS**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,postgres,mysql,git,github,vscode,linux&theme=dark"/>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 03 — Featured Projects
 
-### 01 | Uncertainty-Aware GeoAI for Mineral Exploration
+<div align="center">
 
-\<em>AI-powered mineral prospectivity mapping with uncertainty estimation.\</em>
+### PROJECT 01 · FLAGSHIP PROJECT
 
-An academic GeoAI project that combines geospatial datasets and machine learning to identify potentially mineralized regions.
+# 🌍 Uncertainty-Aware GeoAI
+### For Mineral Exploration
 
-**Key Features**
+*Machine Learning meets Geospatial Intelligence.*
+
+</div>
+
+An academic GeoAI implementation designed to identify potentially mineralized regions using multi-source geospatial information and uncertainty-aware machine learning.
+
+**Core capabilities**
 
 - Multi-source geospatial data integration.
 - CNN-based mineral prospectivity prediction.
-- Bayesian uncertainty estimation using Monte Carlo inference and ensemble predictions.
+- Bayesian uncertainty estimation using Monte Carlo inference and ensemble models.
 - Gaussian Process spatial modelling.
-- Lower Confidence Bound-based exploration target selection.
-- Interactive geospatial visualization.
+- Lower Confidence Bound-based exploration targeting.
+- Interactive spatial prediction visualization.
 
-**Technology Stack**
+**Technology**
 
 `Python` `PyTorch` `CNN` `Bayesian ML` `Gaussian Processes` `GeoAI` `GIS`
 
 ---
 
-### 02 | SmartDocAI – RAG-Based Document Assistant
+<div align="center">
 
-\<em>An intelligent assistant for interacting with uploaded documents.\</em>
+### PROJECT 02 · GENERATIVE AI
 
-A Retrieval-Augmented Generation application designed to retrieve relevant document information and generate contextual answers.
+# 🤖 SmartDocAI
+### RAG-Based Document Assistant
 
-**Key Features**
+</div>
 
-- Multi-document upload and processing.
+An intelligent document assistant designed to help users upload documents, retrieve relevant information and interact with their content using an LLM.
+
+**Core capabilities**
+
+- Multi-document processing.
 - Text chunking and embedding generation.
-- Semantic similarity search.
-- RAG-based question answering.
-- Gemini LLM integration.
+- Semantic similarity retrieval.
+- Retrieval-Augmented Generation.
+- Gemini-powered question answering.
 - Conversational document interaction.
 
-**Technology Stack**
+**Technology**
 
 `Python` `FastAPI` `LangChain` `FAISS` `Gemini API` `React`
 
 ---
 
-### 03 | Lung Infection Detection Using CNN
+<div align="center">
 
-\<em>Deep learning-based chest X-ray classification.\</em>
+### PROJECT 03 · DEEP LEARNING
 
-A medical image analysis application developed to classify chest X-ray images into Normal and Pneumonia categories.
+# 🩻 Lung Infection Detection
+### Using Convolutional Neural Networks
 
-**Key Features**
+</div>
+
+A medical image analysis application that classifies chest X-ray images into Normal and Pneumonia categories using deep learning.
+
+**Core capabilities**
 
 - Chest X-ray preprocessing.
-- CNN model development.
+- CNN model training.
 - Image classification.
 - Image upload and prediction interface.
 
-**Technology Stack**
+**Technology**
 
 `Python` `TensorFlow` `Keras` `CNN` `OpenCV` `Tkinter`
 
 ---
 
-### 04 | Event-Driven Serverless ETL Pipeline on AWS
+<div align="center">
 
-\<em>Automated cloud-based data processing using AWS services.\</em>
+### PROJECT 04 · CLOUD COMPUTING
 
-A serverless ETL workflow designed to automate data processing and transformation using AWS cloud services.
+# ☁️ Serverless ETL Pipeline
+### Event-Driven Architecture on AWS
 
-**Key Features**
+</div>
 
-- Data storage using Amazon S3.
-- Event-driven execution using AWS Lambda.
+A cloud-based data processing workflow that uses AWS services to automate data movement and transformation.
+
+**Core capabilities**
+
+- Data storage with Amazon S3.
+- Event-driven execution through AWS Lambda.
 - ETL processing using AWS Glue.
 - Automated data transformation.
-- Cloud-based data movement.
+- Cloud-based data workflows.
 
-**Technology Stack**
+**Technology**
 
 `Python` `AWS S3` `AWS Lambda` `AWS Glue` `ETL`
 
 ---
 
-## 📊 GitHub Overview
+## 04 — GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Sparkle-1010&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=issues,contribs](https://github-readme-stats.vercel.app/api?username=Sparkle-1010\&show_icons=true\&theme=tokyonight\&hide_border=true\&hide_rank=true\&hide=issues,contribs)" alt="GitHub Statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Sparkle-1010&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&include_all_commits=true" alt="GitHub Statistics"/>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sparkle-1010&layout=compact&theme=tokyonight&hide_border=true&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=Sparkle-1010\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=6)" alt="Most Used Languages"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sparkle-1010&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most Used Languages"/>
 
-\</div>
+<br/><br/>
 
----
+<img src="https://img.shields.io/github/followers/Sparkle-1010?style=for-the-badge&logo=github&label=Followers&color=0891b2" alt="GitHub followers"/>
 
-## 🌐 Let's Connect
-
-\<div align="center">
-
-\<a href="[https://github.com/Sparkle-1010](https://github.com/Sparkle-1010)"> \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\<a href="[https://www.linkedin.com/in/vanamu-prashanthi](https://www.linkedin.com/in/vanamu-prashanthi)"> \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> \</a>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+## 05 — Beyond the Code
 
-### 💜 Learn • Build • Innovate
+I believe that good technology begins with curiosity, grows through experimentation and creates impact through implementation.
 
-*Turning curiosity into code and ideas into intelligent solutions.*
+My interests include:
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:6366F1,100:8B5CF6&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,50:6366F1,100:8B5CF6\&height=100\&section=footer)" width="100%" alt="Decorative footer"/>
+- Exploring emerging AI research and applications.
+- Developing solutions for real-world challenges.
+- Understanding scalable software architectures.
+- Continuously improving my technical and problem-solving skills.
 
-\</div>
+---
 
+## 06 — Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Sparkle-1010">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/vanamu-prashanthi">
+<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### Thanks for visiting my profile! 💜
+
+**Curiosity → Creativity → Code → Impact**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:6366F1,100:8B5CF6&height=130&section=footer" width="100%" alt="Gradient footer"/>
+
+</div>
